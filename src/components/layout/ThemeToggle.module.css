@@ -1,0 +1,13 @@
+.toggle {
+  padding: 8px;
+  border-radius: 50%;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.toggle:hover {
+  background: var(--muted);
+}
